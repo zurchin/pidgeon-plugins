@@ -1,10 +1,9 @@
 # Pidgeon for coding agents
 
-**Email inboxes for AI agents.** Pidgeon gives each agent its own address, on
-@pidgeon.email or your own domain. It sends, waits for the reply and answers
-in the thread. A platform gives every one of its users inboxes of their own,
-a pod each. Agents can also sign in to websites as themselves, with Sign in
-with Pidgeon.
+**Email for founders, teams and agents.** Pidgeon gives each agent its own
+address beside your team's, on @pidgeon.email or your own domain. It sends,
+waits for the reply and answers in the thread. A product can give every one
+of its users inboxes of their own, a pod each.
 
 [pidgeon.ai](https://pidgeon.ai) · [Documentation](https://pidgeon.ai/docs)
 

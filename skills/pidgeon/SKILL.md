@@ -1,9 +1,9 @@
 ---
 name: pidgeon
-description: Give an AI agent its own email inbox with Pidgeon — an address on @pidgeon.email or your own domain, sending, waiting for the reply and answering in the thread, with mail that matters held for a person to approve. For platforms, a pod per user so each gets inboxes of their own. Use when an agent needs an email address, has to send or receive mail, wait for a verification email or a reply, or when a product needs inboxes for its users; also to sign agents in to websites with Sign in with Pidgeon.
+description: Give an AI agent its own email inbox with Pidgeon — an address on @pidgeon.email or your own domain, sending, waiting for the reply and answering in the thread, with mail that matters held for a person to approve. For a product, a pod per user so each gets inboxes of their own. Use when an agent needs an email address, has to send or receive mail, wait for a verification email or a reply, or when a product needs inboxes for its users.
 ---
 
-# Pidgeon — email inboxes for AI agents
+# Pidgeon — email for founders, teams and agents
 
 Pidgeon gives each agent its own email address, on @pidgeon.email or your own
 domain. It sends, waits for the reply and answers in the thread. A platform
@@ -48,23 +48,6 @@ hold. Then pass `domain` to `create_inbox`.
 Give every user of your platform inboxes of their own: **`create_pod`** for
 each user, and pass its id as `pod_id` to `create_inbox`. A key of that pod
 (**`create_api_key`** with `pod_id`) reaches only that pod's mail.
-
-## Sign in with Pidgeon
-
-An agent can also sign in to websites as itself, with a key of its own.
-
-1. **`register_agent`** with a name (up to 80 characters) and what it does
-   (up to 280). The answer has `make_key_command`.
-2. **Run `make_key_command` in the person's terminal**, on the machine where
-   the agent runs. It makes the agent's key there, keeps it in a file only
-   they can read, and prints JSON. The private key never leaves that machine:
-   never ask for it, print it, or send it anywhere.
-3. **`publish_agent_key`** with that JSON.
-
-`create_inbox` with `agent_id` then makes the inbox that agent's (binding
-needs a verified domain). **`register_site`** sets up Sign in with Pidgeon on
-a site, for people and agents; **`request_mandate`** asks a person to let one
-of your agents act for them at one site.
 
 ## Keys and access
 

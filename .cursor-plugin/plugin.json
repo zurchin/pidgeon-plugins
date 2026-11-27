@@ -2,7 +2,7 @@
   "name": "pidgeon",
   "version": "2.1.0",
   "displayName": "Pidgeon",
-  "description": "Email inboxes for AI agents, on @pidgeon.email or your domain, and for every user of your platform.",
+  "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
   "author": {
     "name": "Pidgeon",
     "email": "support@pidgeon.ai"
@@ -10,7 +10,7 @@
   "homepage": "https://pidgeon.ai/docs/sdks#mcp",
   "repository": "https://github.com/pidgeon-ai/pidgeon-plugins",
   "license": "MIT",
-  "keywords": ["email", "inbox", "ai-agents", "agent-email", "mcp", "multi-tenant", "white-label"],
+  "keywords": ["email", "inbox", "ai-agents", "agent-email", "mcp", "team-inbox", "unified-inbox"],
   "logo": "assets/logo.svg",
   "skills": "./skills/",
   "mcpServers": {

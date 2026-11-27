@@ -1,7 +1,7 @@
 {
   "name": "pidgeon",
   "version": "2.1.0",
-  "description": "Email inboxes for AI agents, on @pidgeon.email or your domain, and for every user of your platform.",
+  "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
   "mcpServers": {
     "pidgeon": {
       "httpUrl": "https://pidgeon.ai/mcp",
