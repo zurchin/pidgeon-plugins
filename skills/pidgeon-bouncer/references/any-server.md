@@ -6,10 +6,10 @@ follow it as written.
 ```text
 Add Pidgeon Bouncer to this server, so it sees which AI agents are calling it and who runs them, and acts on the site rules set in Pidgeon.
 
-1. Install Pidgeon's SDK: `npm install @pidgeon-ai/sdk` for TypeScript, or `pip install pidgeon` for Python.
+1. Install Pidgeon's SDK: `npm install @zurchin/sdk` for TypeScript, or `pip install zurchin` for Python.
 2. Read the API key from the environment variable PIDGEON_API_KEY. Never put it in the code or the repository.
 3. In a middleware that runs before the routes that matter (sign-ups, checkout, forms, APIs), when a request carries a Signature-Agent header, or its User-Agent names a known agent (declaredAgentToken from the SDK returns its name), ask Pidgeon about it before handling it:
-     import { Pidgeon } from '@pidgeon-ai/sdk';
+     import { Pidgeon } from '@zurchin/sdk';
      const pidgeon = new Pidgeon({ apiKey: process.env.PIDGEON_API_KEY });
      const answer = await pidgeon.verify(request, { place: 'signup' });
    place says where the request is: signup, checkout, api or other. Python: pidgeon.verify(method, url, headers, place="signup").

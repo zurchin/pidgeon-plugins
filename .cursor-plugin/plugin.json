@@ -8,7 +8,7 @@
     "email": "support@pidgeon.ai"
   },
   "homepage": "https://pidgeon.ai/docs/sdks#mcp",
-  "repository": "https://github.com/pidgeon-ai/pidgeon-plugins",
+  "repository": "https://github.com/zurchin/pidgeon-plugins",
   "license": "MIT",
   "keywords": ["email", "inbox", "ai-agents", "agent-email", "mcp", "team-inbox", "unified-inbox"],
   "logo": "assets/logo.svg",

@@ -37,7 +37,7 @@ Google; the plugin's first call takes you there too.
 ## Claude Code
 
 ```text
-/plugin marketplace add pidgeon-ai/pidgeon-plugins
+/plugin marketplace add zurchin/pidgeon-plugins
 /plugin install pidgeon@pidgeon
 ```
 
@@ -49,7 +49,7 @@ store, not in `settings.json`. The skill is `/pidgeon:pidgeon`.
 ## Codex
 
 ```bash
-codex plugin marketplace add pidgeon-ai/pidgeon-plugins
+codex plugin marketplace add zurchin/pidgeon-plugins
 codex plugin add pidgeon@pidgeon
 ```
 
@@ -69,7 +69,7 @@ Pidgeon is not in the Cursor Marketplace yet. To install it from here, clone
 it into Cursor's local plugin directory:
 
 ```bash
-git clone https://github.com/pidgeon-ai/pidgeon-plugins.git ~/.cursor/plugins/local/pidgeon
+git clone https://github.com/zurchin/pidgeon-plugins.git ~/.cursor/plugins/local/pidgeon
 ```
 
 Reload Cursor and sign in when it asks. For an agent with nobody there to
@@ -78,7 +78,7 @@ sign in, set `PIDGEON_API_KEY` under **Plugins → Configure** instead.
 ## Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/pidgeon-ai/pidgeon-plugins
+gemini extensions install https://github.com/zurchin/pidgeon-plugins
 ```
 
 Gemini CLI asks for a key during the install. Leave it empty to sign in, then

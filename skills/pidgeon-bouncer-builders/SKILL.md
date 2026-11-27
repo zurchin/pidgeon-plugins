@@ -181,12 +181,12 @@ Add Pidgeon Bouncer to this app, so it learns which AI agents visit and sign up,
 An AI agent that signs its requests (Web Bot Auth) sends the headers Signature, Signature-Input and Signature-Agent with each one. Where the check goes depends on how this app runs. Look at package.json:
 
 A. It uses Next.js: check every agent request in the proxy.
-   1. Install Pidgeon's SDK: npm install @pidgeon-ai/sdk
+   1. Install Pidgeon's SDK: npm install @zurchin/sdk
    2. Ask me for a Pidgeon API key with read access (pidgeon.ai, API keys) and store it as the server-side environment variable PIDGEON_API_KEY where Bolt keeps this app's secrets, never in the code, the repository or a NEXT_PUBLIC_ variable.
    3. Add proxy.ts at the root (src/proxy.ts if the app uses src/). Before Next.js 16 the file is middleware.ts and the function is named middleware, not proxy. If the app already has one, call observe inside it.
 
       import { NextResponse, type NextFetchEvent, type NextRequest } from 'next/server';
-      import { bouncer } from '@pidgeon-ai/sdk/next';
+      import { bouncer } from '@zurchin/sdk/next';
 
       // Without a key it does nothing, so the preview is untouched.
       const observe = bouncer({ apiKey: process.env.PIDGEON_API_KEY });
@@ -357,12 +357,12 @@ Add Pidgeon Bouncer to this app's server, so it learns which AI agents call it a
 
 An AI agent that signs its requests (Web Bot Auth) sends the headers Signature, Signature-Input and Signature-Agent with each one.
 
-1. Install Pidgeon's SDK: npm install @pidgeon-ai/sdk (for a Python server, pip install pidgeon).
+1. Install Pidgeon's SDK: npm install @zurchin/sdk (for a Python server, pip install zurchin).
 2. Ask me for a Pidgeon API key with read access (pidgeon.ai, API keys) and store it in Secrets as PIDGEON_API_KEY, for the workspace and the published app. Never put it in the code or the repository.
 3. Add this middleware (server/pidgeon.ts, or next to the server's other middleware):
 
    import type { NextFunction, Request, Response } from 'express';
-   import { Pidgeon, PidgeonError, declaredAgentToken, type VerifyAnswer } from '@pidgeon-ai/sdk';
+   import { Pidgeon, PidgeonError, declaredAgentToken, type VerifyAnswer } from '@zurchin/sdk';
 
    declare global {
      namespace Express {
@@ -423,10 +423,10 @@ Docs: https://pidgeon.ai/docs/bouncer#replit
 
 Add Pidgeon Bouncer to this server, so it sees which AI agents are calling it and who runs them, and acts on the site rules set in Pidgeon.
 
-1. Install Pidgeon's SDK: `npm install @pidgeon-ai/sdk` for TypeScript, or `pip install pidgeon` for Python.
+1. Install Pidgeon's SDK: `npm install @zurchin/sdk` for TypeScript, or `pip install zurchin` for Python.
 2. Read the API key from the environment variable PIDGEON_API_KEY. Never put it in the code or the repository.
 3. In a middleware that runs before the routes that matter (sign-ups, checkout, forms, APIs), when a request carries a Signature-Agent header, or its User-Agent names a known agent (declaredAgentToken from the SDK returns its name), ask Pidgeon about it before handling it:
-     import { Pidgeon } from '@pidgeon-ai/sdk';
+     import { Pidgeon } from '@zurchin/sdk';
      const pidgeon = new Pidgeon({ apiKey: process.env.PIDGEON_API_KEY });
      const answer = await pidgeon.verify(request, { place: 'signup' });
    place says where the request is: signup, checkout, api or other. Python: pidgeon.verify(method, url, headers, place="signup").
