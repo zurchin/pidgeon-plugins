@@ -55,4 +55,4 @@ Without a browser sign-in, the plugin uses an API key from
 <https://zurchin.com/keys>. Give it the narrowest access the agent needs:
 `read`, `draft` (writes drafts, never sends), `send`, or `admin`.
 
-Questions: support@pidgeon.ai.
+Questions: support@zurchin.com.

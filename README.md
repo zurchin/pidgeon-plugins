@@ -106,6 +106,6 @@ gemini extensions update pidgeon
 ## Contributing
 
 Open an issue and say what is wrong, or email
-[support@pidgeon.ai](mailto:support@pidgeon.ai).
+[support@zurchin.com](mailto:support@zurchin.com).
 
 MIT licensed.
