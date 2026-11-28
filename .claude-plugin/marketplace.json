@@ -1,16 +1,16 @@
 {
   "name": "pidgeon",
   "owner": {
-    "name": "Pidgeon",
+    "name": "Zurchin",
     "email": "support@pidgeon.ai",
-    "url": "https://pidgeon.ai"
+    "url": "https://zurchin.com"
   },
-  "description": "Pidgeon's plugin: the hosted MCP server and the skill, from one install.",
+  "description": "Zurchin's plugin: the hosted MCP server and the skill, from one install.",
   "plugins": [
     {
       "name": "pidgeon",
       "source": "./",
-      "description": "Email for founders, teams and agents: addresses for your agents beside your team's, on @pidgeon.email or your domain, sending, replies and arriving mail. Every tool of the hosted MCP server, plus the skill.",
+      "description": "Email for founders, teams and agents: addresses for your agents beside your team's, on @zurchin.email or your domain, sending, replies and arriving mail. Every tool of the hosted MCP server, plus the skill.",
       "skills": ["./skills/pidgeon"],
       "category": "productivity",
       "tags": ["email", "inbox", "ai-agents", "agent-email", "mcp", "team-inbox", "unified-inbox"]

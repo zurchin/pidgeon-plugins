@@ -1,30 +1,30 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "pidgeon",
-  "displayName": "Pidgeon",
+  "displayName": "Zurchin",
   "version": "2.1.0",
   "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
   "author": {
-    "name": "Pidgeon",
+    "name": "Zurchin",
     "email": "support@pidgeon.ai",
-    "url": "https://pidgeon.ai"
+    "url": "https://zurchin.com"
   },
-  "homepage": "https://pidgeon.ai/docs/sdks#mcp",
+  "homepage": "https://zurchin.com/docs/sdks#mcp",
   "repository": "https://github.com/zurchin/pidgeon-plugins",
   "license": "MIT",
   "keywords": ["email", "inbox", "ai-agents", "agent-email", "mcp", "team-inbox", "unified-inbox"],
   "userConfig": {
     "api_key": {
       "type": "string",
-      "title": "Pidgeon API key",
-      "description": "Optional. Leave it empty and Claude Code signs you in to Pidgeon instead. For an agent with nobody there to sign in, a key from https://pidgeon.ai/keys, with the narrowest access the agent needs.",
+      "title": "Zurchin API key",
+      "description": "Optional. Leave it empty and Claude Code signs you in to Zurchin instead. For an agent with nobody there to sign in, a key from https://zurchin.com/keys, with the narrowest access the agent needs.",
       "sensitive": true
     }
   },
   "mcpServers": {
     "pidgeon": {
       "type": "http",
-      "url": "https://pidgeon.ai/mcp",
+      "url": "https://zurchin.com/mcp",
       "headers": {
         "x-api-key": "${user_config.api_key}"
       }

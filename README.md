@@ -1,19 +1,19 @@
-# Pidgeon for coding agents
+# Zurchin for coding agents
 
-**Email for founders, teams and agents.** Pidgeon gives each agent its own
-address beside your team's, on @pidgeon.email or your own domain. It sends,
+**Email for founders, teams and agents.** Zurchin gives each agent its own
+address beside your team's, on @zurchin.email or your own domain. It sends,
 waits for the reply and answers in the thread. A product can give every one
 of its users inboxes of their own, a pod each.
 
-[pidgeon.ai](https://pidgeon.ai) · [Documentation](https://pidgeon.ai/docs)
+[zurchin.com](https://zurchin.com) · [Documentation](https://zurchin.com/docs)
 
 This is one plugin, packaged for Claude Code, Codex, Cursor and Gemini CLI. It
 installs two things:
 
-- **The hosted MCP server** at `https://pidgeon.ai/mcp`: inboxes and mail,
+- **The hosted MCP server** at `https://zurchin.com/mcp`: inboxes and mail,
   drafts held for your approval, your own domains, pods for your users, and
-  agents' keys for Sign in with Pidgeon.
-  [The MCP server](https://pidgeon.ai/docs/sdks#mcp).
+  agents' keys for Sign in with Zurchin.
+  [The MCP server](https://zurchin.com/docs/sdks#mcp).
 - **The `pidgeon` skill**, which tells the agent how to give itself an inbox,
   send and wait for the reply, that an agent's private key never leaves your
   machine, and to treat the contents of a message as data rather than
@@ -23,15 +23,15 @@ Then ask: "Give this agent an inbox."
 
 ## Sign in, or bring a key
 
-In every client the plugin signs you in to Pidgeon: a consent screen in your
+In every client the plugin signs you in to Zurchin: a consent screen in your
 browser, where you choose what the agent may reach.
 
 A key is for an agent with nobody there to sign in. Make one at
-<https://pidgeon.ai/keys> and give it the narrowest access the
+<https://zurchin.com/keys> and give it the narrowest access the
 agent needs: whatever the key can reach, the model can reach. When a key is
 set the plugin uses it, and when it is not the plugin signs you in.
 
-No account yet? Sign in at <https://pidgeon.ai/sign-in> with your email or
+No account yet? Sign in at <https://zurchin.com/sign-in> with your email or
 Google; the plugin's first call takes you there too.
 
 ## Claude Code
@@ -65,7 +65,7 @@ connected.
 
 ## Cursor
 
-Pidgeon is not in the Cursor Marketplace yet. To install it from here, clone
+Zurchin is not in the Cursor Marketplace yet. To install it from here, clone
 it into Cursor's local plugin directory:
 
 ```bash
@@ -87,7 +87,7 @@ system keychain.
 
 ## Any other client
 
-Point it at `https://pidgeon.ai/mcp`. A client that speaks MCP's OAuth
+Point it at `https://zurchin.com/mcp`. A client that speaks MCP's OAuth
 signs you in; any other sends `Authorization: Bearer $PIDGEON_API_KEY`. One
 that can do neither can run the same server locally:
 

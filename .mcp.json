@@ -2,7 +2,7 @@
   "mcpServers": {
     "pidgeon": {
       "type": "http",
-      "url": "https://pidgeon.ai/mcp",
+      "url": "https://zurchin.com/mcp",
       "env_http_headers": {
         "x-api-key": "PIDGEON_API_KEY"
       }
