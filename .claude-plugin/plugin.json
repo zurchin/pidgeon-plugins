@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "pidgeon",
+  "name": "zurchin",
   "displayName": "Zurchin",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
   "author": {
     "name": "Zurchin",
@@ -22,7 +22,7 @@
     }
   },
   "mcpServers": {
-    "pidgeon": {
+    "zurchin": {
       "type": "http",
       "url": "https://zurchin.com/mcp",
       "headers": {

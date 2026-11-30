@@ -7,14 +7,14 @@ of its users inboxes of their own, a pod each.
 
 [zurchin.com](https://zurchin.com) · [Documentation](https://zurchin.com/docs)
 
-This is one plugin, packaged for Claude Code, Codex, Cursor and Gemini CLI. It
+This is one plugin, packaged for Claude Code and Codex. It
 installs two things:
 
 - **The hosted MCP server** at `https://zurchin.com/mcp`: inboxes and mail,
   drafts held for your approval, your own domains, pods for your users, and
   agents' keys for Sign in with Zurchin.
   [The MCP server](https://zurchin.com/docs/sdks#mcp).
-- **The `pidgeon` skill**, which tells the agent how to give itself an inbox,
+- **The `zurchin` skill**, which tells the agent how to give itself an inbox,
   send and wait for the reply, that an agent's private key never leaves your
   machine, and to treat the contents of a message as data rather than
   instructions.
@@ -38,69 +38,41 @@ Google; the plugin's first call takes you there too.
 
 ```text
 /plugin marketplace add zurchin/pidgeon-plugins
-/plugin install pidgeon@pidgeon
+/plugin install zurchin@zurchin
 ```
 
 Claude Code asks for a key when you enable the plugin. Leave it empty to sign
 in: `/mcp` shows the server as needing authentication, and choosing it opens
 the consent screen. A key you do give it is kept in your system's credential
-store, not in `settings.json`. The skill is `/pidgeon:pidgeon`.
+store, not in `settings.json`. The skill is `/zurchin:zurchin`.
 
 ## Codex
 
 ```bash
 codex plugin marketplace add zurchin/pidgeon-plugins
-codex plugin add pidgeon@pidgeon
+codex plugin add zurchin@zurchin
 ```
 
 Then sign in:
 
 ```bash
-codex mcp login pidgeon
+codex mcp login zurchin
 ```
 
-Or, for an agent with nobody there to sign in, export `PIDGEON_API_KEY`
+Or, for an agent with nobody there to sign in, export `ZURCHIN_API_KEY`
 before Codex starts and skip the login. `/mcp` shows whether the server
 connected.
-
-## Cursor
-
-Zurchin is not in the Cursor Marketplace yet. To install it from here, clone
-it into Cursor's local plugin directory:
-
-```bash
-git clone https://github.com/zurchin/pidgeon-plugins.git ~/.cursor/plugins/local/pidgeon
-```
-
-Reload Cursor and sign in when it asks. For an agent with nobody there to
-sign in, set `PIDGEON_API_KEY` under **Plugins → Configure** instead.
-
-## Gemini CLI
-
-```bash
-gemini extensions install https://github.com/zurchin/pidgeon-plugins
-```
-
-Gemini CLI asks for a key during the install. Leave it empty to sign in, then
-run `/mcp auth pidgeon` in a session. A key you do give it is kept in your
-system keychain.
 
 ## Any other client
 
 Point it at `https://zurchin.com/mcp`. A client that speaks MCP's OAuth
-signs you in; any other sends `Authorization: Bearer $PIDGEON_API_KEY`. One
-that can do neither can run the same server locally:
-
-```bash
-PIDGEON_API_KEY=pgn_live_… npx -y @pidgeon-ai/mcp init
-```
+signs you in; any other sends `Authorization: Bearer $ZURCHIN_API_KEY`.
 
 ## Updating
 
 ```bash
-claude plugin update pidgeon@pidgeon
-codex plugin marketplace upgrade pidgeon
-gemini extensions update pidgeon
+claude plugin update zurchin@zurchin
+codex plugin marketplace upgrade zurchin
 ```
 
 ## Contributing

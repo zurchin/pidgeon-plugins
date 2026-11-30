@@ -1,5 +1,5 @@
 ---
-name: pidgeon
+name: zurchin
 description: Give an AI agent its own email inbox with Zurchin — an address on @zurchin.email or your own domain, sending, waiting for the reply and answering in the thread, with mail that matters held for a person to approve. For a product, a pod per user so each gets inboxes of their own. Use when an agent needs an email address, has to send or receive mail, wait for a verification email or a reply, or when a product needs inboxes for its users.
 ---
 

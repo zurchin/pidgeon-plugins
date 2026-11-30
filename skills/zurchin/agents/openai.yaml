@@ -1,11 +1,11 @@
 interface:
   display_name: 'Zurchin'
   short_description: 'Give an agent its own email inbox'
-  default_prompt: 'Use $pidgeon to give this agent an inbox.'
+  default_prompt: 'Use $zurchin to give this agent an inbox.'
 dependencies:
   tools:
     - type: 'mcp'
-      value: 'pidgeon'
+      value: 'zurchin'
       description: "Zurchin's hosted MCP server"
       transport: 'streamable_http'
       url: 'https://zurchin.com/mcp'
